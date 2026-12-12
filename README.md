@@ -1,6 +1,6 @@
 # Hi there, I'm Krish Kumar 👋
 
-🎓 **B.Tech in Mathematics & Computing Undergrad**  
+🎓 **B.Tech in Mathematics & Computing UG**  
 💻 Passionate about **C, C++, Python, Data Structures & Algorithms (DSA)**, and **Web Development**  
 📍 Patna, Bihar, India
 
