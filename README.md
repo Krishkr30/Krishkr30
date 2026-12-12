@@ -19,6 +19,9 @@
 
 ---
 
-### 🤝 Connect With Me
-- **LinkedIn:** [Krish-Kumar](https://in.linkedin.com/in/Krishkr30)
-- **GitHub:** [github.com/Krishkr30](https://github.com/Krishkr30)
+## 📬 Connect with Me
+- **LinkedIn:** [Krish Kumar](https://linkedin.com/in/krish-kumar)
+- **GitHub:** [@Krishkr30](https://github.com/Krishkr30)
+
+---
+*Keep learning, keep building!* 🚀
