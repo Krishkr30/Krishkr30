@@ -22,6 +22,12 @@
 ## 📬 Connect with Me
 - **LinkedIn:** [Krish Kumar](https://linkedin.com/in/krish-kumar)
 - **GitHub:** [@Krishkr30](https://github.com/Krishkr30)
+- 
+- # 📬 Contact Form
+
+Please fill out this form for any academic queries, collaborations, or feedback. I usually reply within 24 hours.
+
+👉 **[Click Here to Open the Contact Form](https://docs.google.com/forms/d/e/1FAIpQLSfFteXsJvBzI_33C3vl7B4dPLW_G_DigZiTmUoeLfZf7ATk_Q/viewform?usp=publish-editor)**
 
 ---
 *Keep learning, keep building!* 🚀
